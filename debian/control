@@ -1,0 +1,35 @@
+Source: openai-python
+Section: python
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-python,
+ pybuild-plugin-pyproject,
+ python3-all,
+ python3-hatchling,
+ python3-hatch-fancy-pypi-readme,
+Standards-Version: 4.7.0
+Homepage: https://github.com/openai/openai-python
+Vcs-Git: https://github.com/Vitexus/openai-python.git
+Vcs-Browser: https://github.com/Vitexus/openai-python
+Rules-Requires-Root: no
+
+Package: python3-openai
+Architecture: all
+Depends:
+ ${misc:Depends},
+ ${python3:Depends},
+ python3-anyio,
+ python3-distro,
+ python3-httpx (>= 0.23.0),
+ python3-jiter (>= 0.10.0),
+ python3-pydantic,
+ python3-sniffio,
+ python3-tqdm,
+ python3-typing-extensions (>= 4.14),
+Description: Official Python client for the OpenAI API
+ The OpenAI Python package provides typed access to the OpenAI REST APIs,
+ including streaming and structured response support.
+ .
+ This package provides the Python 3 library.
